@@ -1,0 +1,72 @@
+{
+  "validation": {
+    "provenance": {
+      "source": {
+        "protocol.py": "6a156933fd3d66b71b8d6c79a0617c500635fbcbbc5178723b61b801ca84f639",
+        "prepare.py": "2ccbb8d77784bb83b60fc478f13129367b48eee5b8e6d8a8e6763f256a5d168a",
+        "learning.py": "48d24fd0507bf316fbed024c74fe7bc6ff4da3ea1bb032448d3ff7cf29ff79c2",
+        "routes.py": "13e42100c65207e0a10b83cb06e1dc848619bf2e186f69f7acff4db827352a3f",
+        "experiment.py": "27ae4c09c934165b4d1475b642ee5f7dfb2f19698414e8aed14e9d924009638d",
+        "requirements.lock": "1c7464aa2bc31485ce128d4ec31ce89d011f0c222efa91796b6c99ad29a54e23",
+        "fetch.py": "879233a7ffcbf3c372bc27074e4171794a0c027f0b9500d68915c79c7038c2e7"
+      },
+      "python": "3.12.13",
+      "tgb": "2.3.0",
+      "lightgbm": "4.6.0",
+      "numpy": "2.5.5",
+      "archive": "673ed605256f7a80945e28023a6b75e1855f0782859de577868856865b50fea9"
+    },
+    "split": "val",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "config": {
+      "warmup": 350,
+      "period": 140,
+      "per_day": 220,
+      "width": 20,
+      "leaves": 31,
+      "rounds": 140,
+      "objective": "binary"
+    },
+    "baselines": false,
+    "models": {
+      "seed0": "1cfaccd964f422740d778e17dae473470e2c2ed6a1be1765900829ff7a460bf0",
+      "seed1": "87244e7693eab0cda07ca75f40b8eba31472e4a03b463eeeb058ee4fe27cdef6",
+      "seed2": "67b825845c7d8c00866b7c417daf578aefa52d99b6e76d93f7d4bb1c269de585",
+      "seed3": "1b36a8fe0cd9c05b23a18892e8342d863fca7c668160622a3e76637ba0ab50e0",
+      "seed4": "03063f33b4cb596eb02c937dafb9b632058c7e6c78a7cdb16e6c3b1047d2e511"
+    },
+    "num_leaves": {
+      "seed0": 4340,
+      "seed1": 4340,
+      "seed2": 4340,
+      "seed3": 4340,
+      "seed4": 4340
+    },
+    "result": {
+      "mrr": {
+        "seed0": 0.918496318876318,
+        "seed1": 0.9186306801870999,
+        "seed2": 0.9186758861877713,
+        "seed3": 0.918649048910353,
+        "seed4": 0.9185354609220457
+      },
+      "events": 10099015,
+      "days": 179,
+      "observed_routes": 2069400,
+      "validation_by_age": {},
+      "score_seconds": 442.2962507499615,
+      "peak_rss_native": 5002706944,
+      "mean": 0.9185974790167176,
+      "sample_sd": 7.744203346594945e-05
+    },
+    "seconds": 582.9024153749924
+  },
+  "label": "selected",
+  "driver": "02eaa311e29b67a9416a1fa3a106cce892e5c93b3c8a23a488769e576b965b2e"
+}

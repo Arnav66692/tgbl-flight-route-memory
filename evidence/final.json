@@ -1,0 +1,21 @@
+{
+  "frozen": "b6b4dfcb5d67d3fedbae232e121540997453cd12b8a0406e7d0267851d6cb98e",
+  "split": "test",
+  "result": {
+    "mrr": {
+      "seed0": 0.9164063307144817,
+      "seed1": 0.9164507134297156,
+      "seed2": 0.9166272614563722,
+      "seed3": 0.9164794889356834,
+      "seed4": 0.9164256523592665
+    },
+    "events": 10026943,
+    "days": 149,
+    "observed_routes": 2309707,
+    "validation_by_age": {},
+    "score_seconds": 543.8873254589853,
+    "peak_rss_native": 7697367040,
+    "mean": 0.9164778893791039,
+    "sample_sd": 8.789547342987003e-05
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "provenance": {
+    "source": {
+      "protocol.py": "6a156933fd3d66b71b8d6c79a0617c500635fbcbbc5178723b61b801ca84f639",
+      "prepare.py": "2ccbb8d77784bb83b60fc478f13129367b48eee5b8e6d8a8e6763f256a5d168a",
+      "learning.py": "48d24fd0507bf316fbed024c74fe7bc6ff4da3ea1bb032448d3ff7cf29ff79c2",
+      "routes.py": "13e42100c65207e0a10b83cb06e1dc848619bf2e186f69f7acff4db827352a3f",
+      "experiment.py": "27ae4c09c934165b4d1475b642ee5f7dfb2f19698414e8aed14e9d924009638d",
+      "requirements.lock": "1c7464aa2bc31485ce128d4ec31ce89d011f0c222efa91796b6c99ad29a54e23",
+      "fetch.py": "879233a7ffcbf3c372bc27074e4171794a0c027f0b9500d68915c79c7038c2e7"
+    },
+    "python": "3.12.13",
+    "tgb": "2.3.0",
+    "lightgbm": "4.6.0",
+    "numpy": "2.5.5",
+    "archive": "673ed605256f7a80945e28023a6b75e1855f0782859de577868856865b50fea9"
+  },
+  "split": "val",
+  "seeds": [
+    0
+  ],
+  "config": {
+    "warmup": 350,
+    "period": 140,
+    "per_day": 240,
+    "width": 10,
+    "leaves": 31,
+    "rounds": 100,
+    "objective": "binary"
+  },
+  "baselines": true,
+  "models": {
+    "seed0": "b8bb6c2b2011affa5231767c8ca1d3d24f623254c057a171f7ead64d46ef3b0f"
+  },
+  "num_leaves": {
+    "seed0": 3100
+  },
+  "result": {
+    "mrr": {
+      "local": 0.8855734488330702,
+      "base": 0.8383589281332344,
+      "weekday": 0.8838407335077904,
+      "schedule": 0.903268659066382,
+      "seed0": 0.9182050920446326
+    },
+    "events": 10099015,
+    "days": 179,
+    "observed_routes": 2069400,
+    "validation_by_age": {
+      "1": {
+        "events": 6825353,
+        "local": 0.9932902066843269,
+        "base": 0.9702073318217497,
+        "weekday": 0.9805485560460657,
+        "schedule": 0.9917067743079157,
+        "seed0": 0.9929611422458468
+      },
+      "2-6": {
+        "events": 1580421,
+        "local": 0.8682125852966865,
+        "base": 0.8122314380384401,
+        "weekday": 0.8815928377052019,
+        "schedule": 0.928990694241677,
+        "seed0": 0.9329207820639209
+      },
+      "7": {
+        "events": 121972,
+        "local": 0.7573308530015808,
+        "base": 0.5491107014745383,
+        "weekday": 0.7968444758908961,
+        "schedule": 0.9248131694549722,
+        "seed0": 0.892794173031646
+      },
+      "8-28": {
+        "events": 645051,
+        "local": 0.6720849376478796,
+        "base": 0.39143588229118115,
+        "weekday": 0.6584943012154084,
+        "schedule": 0.7521564727760063,
+        "seed0": 0.783439242519165
+      },
+      "29+": {
+        "events": 691829,
+        "local": 0.3627706759839205,
+        "base": 0.2840997850275417,
+        "weekday": 0.41250210414299726,
+        "schedule": 0.34930231627384895,
+        "seed0": 0.4588731545553337
+      },
+      "new": {
+        "events": 234389,
+        "local": 0.06333246993329367,
+        "base": 0.19157714358497896,
+        "weekday": 0.13954137823208687,
+        "schedule": 0.19429446083149043,
+        "seed0": 0.3819854447919827
+      }
+    },
+    "score_seconds": 122.88370862504235,
+    "peak_rss_native": 3528278016
+  },
+  "seconds": 147.23897612502333
+}

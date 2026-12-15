@@ -1,0 +1,50 @@
+{
+  "provenance": {
+    "source": {
+      "protocol.py": "6a156933fd3d66b71b8d6c79a0617c500635fbcbbc5178723b61b801ca84f639",
+      "prepare.py": "2ccbb8d77784bb83b60fc478f13129367b48eee5b8e6d8a8e6763f256a5d168a",
+      "learning.py": "48d24fd0507bf316fbed024c74fe7bc6ff4da3ea1bb032448d3ff7cf29ff79c2",
+      "routes.py": "13e42100c65207e0a10b83cb06e1dc848619bf2e186f69f7acff4db827352a3f",
+      "experiment.py": "27ae4c09c934165b4d1475b642ee5f7dfb2f19698414e8aed14e9d924009638d",
+      "requirements.lock": "1c7464aa2bc31485ce128d4ec31ce89d011f0c222efa91796b6c99ad29a54e23",
+      "fetch.py": "879233a7ffcbf3c372bc27074e4171794a0c027f0b9500d68915c79c7038c2e7"
+    },
+    "python": "3.12.13",
+    "tgb": "2.3.0",
+    "lightgbm": "4.6.0",
+    "numpy": "2.5.5",
+    "archive": "673ed605256f7a80945e28023a6b75e1855f0782859de577868856865b50fea9"
+  },
+  "split": "val",
+  "seeds": [
+    0
+  ],
+  "config": {
+    "warmup": 350,
+    "period": 140,
+    "per_day": 220,
+    "width": 20,
+    "leaves": 31,
+    "rounds": 140,
+    "objective": "binary"
+  },
+  "baselines": false,
+  "models": {
+    "seed0": "1cfaccd964f422740d778e17dae473470e2c2ed6a1be1765900829ff7a460bf0"
+  },
+  "num_leaves": {
+    "seed0": 4340
+  },
+  "result": {
+    "mrr": {
+      "seed0": 0.918496318876318
+    },
+    "events": 10099015,
+    "days": 179,
+    "observed_routes": 2069400,
+    "validation_by_age": {},
+    "score_seconds": 128.11033170804149,
+    "peak_rss_native": 4249075712
+  },
+  "seconds": 160.39594845898682
+}

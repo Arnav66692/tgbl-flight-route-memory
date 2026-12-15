@@ -1,0 +1,16 @@
+.DS_Store
+.browse/
+.uv-cache/
+.venv/
+__pycache__/
+.private/
+*.pkl
+*.npy
+*.npz
+*.csv
+*.zip
+*.bin
+*.parquet
+*.dylib
+*.so
+.gstack/
