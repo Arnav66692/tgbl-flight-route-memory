@@ -55,7 +55,7 @@ Strohmeier, Olive, Lübbe, Schäfer and Lenders, [Crowdsourced air traffic data 
 
 Cornell, Smirnov, Zarzar Gandler and Cao, [On the Power of Heuristics in Temporal Graphs](https://proceedings.mlr.press/v296/cornell25a.html), 2025.
 
-AI assistance was used for implementation, testing, analysis and writing. No pretrained model is used to score routes.
+No pretrained model is used to score routes.
 
 ### Selected configuration and final evaluation
 
